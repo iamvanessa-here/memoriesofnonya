@@ -23,3 +23,4 @@ File names are case-sensitive on most hosts. Resize large scans to about 1600 px
 | Visual Details | `#/details` | `src/pages/Details.jsx` |
 
 Edit chapter text in `src/data/chapters.js`, detail text in `src/data/details.js`, and colours at the top of `src/styles.css`.
+
